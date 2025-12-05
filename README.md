@@ -35,11 +35,4 @@ In this project:
 - Trainable parameters: **~295K**
 - Only **0.23%** of the model is trained!
 
----
 
-## 🛠️ Installation
-
-Make sure you have Python 3.9+ and install dependencies:
-
-```bash
-pip install torch transformers peft accelerate
